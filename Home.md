@@ -6,7 +6,4 @@ In this wiki you will find all of the documentation for my project!
 
 # Structure Chart
 
-# Test Reports
-
-# Data Dictionary
 
