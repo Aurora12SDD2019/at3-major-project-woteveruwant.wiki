@@ -1,1 +1,2 @@
-aa
+Here is a link to the structure chart for this program as I do not know how to upload my own photos into this wiki!
+[Click Here!](https://www.lucidchart.com/invitations/accept/5e4f6118-6935-4cdb-a43c-dc66a8ccd109)
